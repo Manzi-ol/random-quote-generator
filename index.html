@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Random Quote Generator — #07 of 100 Projects</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-wrapper">
+    <header>
+      <div class="badge">#07 / 100 Projects</div>
+      <h1>Quote Generator</h1>
+      <p class="subtitle">Press <kbd>Space</kbd> or click New Quote — auto-cycles every 15 s</p>
+    </header>
+
+    <nav class="category-filters" aria-label="Filter by category">
+      <button class="filter-btn active" data-cat="all">All</button>
+      <button class="filter-btn" data-cat="Tech">Tech</button>
+      <button class="filter-btn" data-cat="Life">Life</button>
+      <button class="filter-btn" data-cat="Africa">Africa</button>
+      <button class="filter-btn" data-cat="Code">Code</button>
+      <button class="filter-btn" data-cat="Mindset">Mindset</button>
+    </nav>
+
+    <main class="card quote-card">
+      <div class="quote-body" id="quote-body">
+        <div class="quote-icon">"</div>
+        <p class="quote-text" id="quote-text">Loading…</p>
+        <p class="quote-author" id="quote-author">— …</p>
+        <span class="quote-category-badge" id="quote-category"></span>
+      </div>
+      <div class="quote-meta">
+        <span class="quote-counter" id="quote-counter">1 / 30</span>
+      </div>
+    </main>
+
+    <div class="actions">
+      <button id="btn-new" class="btn btn-primary">New Quote</button>
+      <button id="btn-copy" class="btn btn-secondary">Copy</button>
+      <button id="btn-tweet" class="btn btn-tweet">Share on 𝕏</button>
+    </div>
+
+    <div class="toast" id="toast">Copied to clipboard!</div>
+
+    <footer>Part of <a href="https://github.com/manzi" target="_blank" rel="noopener">Manzi's 100 GitHub Projects Roadmap</a></footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

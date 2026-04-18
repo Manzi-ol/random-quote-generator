@@ -1,0 +1,250 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg: #0f1a13;
+  --card: #1a2520;
+  --accent: #c9973a;
+  --green: #6ee7a0;
+  --text: #f5f0e8;
+  --muted: rgba(245, 240, 232, 0.5);
+  --border: rgba(245, 240, 232, 0.1);
+  --radius: 12px;
+  --font: 'Segoe UI', system-ui, sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  min-height: 100vh;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 2rem 1rem 4rem;
+}
+
+.page-wrapper {
+  width: 100%;
+  max-width: 700px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* Header */
+header { text-align: center; }
+
+.badge {
+  display: inline-block;
+  background: rgba(201, 151, 58, 0.15);
+  color: var(--accent);
+  border: 1px solid rgba(201, 151, 58, 0.3);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 0.25rem 0.75rem;
+  border-radius: 99px;
+  margin-bottom: 0.75rem;
+}
+
+h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.subtitle {
+  color: var(--muted);
+  font-size: 0.9rem;
+  margin-top: 0.35rem;
+}
+
+kbd {
+  background: rgba(245, 240, 232, 0.12);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 0.1rem 0.4rem;
+  font-size: 0.82rem;
+  font-family: monospace;
+}
+
+/* Category filters */
+.category-filters {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.filter-btn {
+  background: var(--card);
+  border: 1px solid var(--border);
+  color: var(--muted);
+  font-family: var(--font);
+  font-size: 0.85rem;
+  font-weight: 500;
+  padding: 0.4rem 1rem;
+  border-radius: 99px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.filter-btn:hover { color: var(--text); border-color: rgba(245,240,232,0.25); }
+
+.filter-btn.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #0f1a13;
+  font-weight: 700;
+}
+
+/* Quote card */
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 2.5rem 2rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  min-height: 220px;
+}
+
+.quote-body {
+  position: relative;
+  opacity: 1;
+  transition: opacity 0.35s ease;
+  flex: 1;
+}
+
+.quote-body.fade-out { opacity: 0; }
+
+.quote-icon {
+  position: absolute;
+  top: -0.5rem;
+  left: -0.25rem;
+  font-size: 5rem;
+  line-height: 1;
+  color: rgba(201, 151, 58, 0.15);
+  font-family: Georgia, serif;
+  pointer-events: none;
+  user-select: none;
+}
+
+.quote-text {
+  font-size: 1.25rem;
+  line-height: 1.7;
+  color: var(--text);
+  position: relative;
+  z-index: 1;
+  padding-left: 0.5rem;
+  font-style: italic;
+}
+
+.quote-author {
+  color: var(--accent);
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-top: 1rem;
+  padding-left: 0.5rem;
+}
+
+.quote-category-badge {
+  display: inline-block;
+  margin-top: 0.5rem;
+  margin-left: 0.5rem;
+  background: rgba(110, 231, 160, 0.1);
+  border: 1px solid rgba(110, 231, 160, 0.25);
+  color: var(--green);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.2rem 0.6rem;
+  border-radius: 99px;
+}
+
+.quote-meta {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.quote-counter {
+  font-size: 0.78rem;
+  color: var(--muted);
+  font-weight: 500;
+}
+
+/* Actions */
+.actions {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.btn {
+  font-family: var(--font);
+  font-size: 0.9rem;
+  font-weight: 600;
+  border-radius: 8px;
+  padding: 0.6rem 1.5rem;
+  cursor: pointer;
+  border: none;
+  transition: all 0.2s;
+}
+
+.btn-primary {
+  background: var(--accent);
+  color: #0f1a13;
+}
+.btn-primary:hover { background: #d9a84a; transform: translateY(-1px); }
+
+.btn-secondary {
+  background: var(--card);
+  border: 1px solid var(--border);
+  color: var(--text);
+}
+.btn-secondary:hover { border-color: rgba(245,240,232,0.3); background: rgba(255,255,255,0.05); }
+
+.btn-tweet {
+  background: rgba(29, 155, 240, 0.15);
+  border: 1px solid rgba(29, 155, 240, 0.3);
+  color: #1d9bf0;
+}
+.btn-tweet:hover { background: rgba(29, 155, 240, 0.25); }
+
+/* Toast */
+.toast {
+  position: fixed;
+  bottom: 2rem;
+  left: 50%;
+  transform: translateX(-50%) translateY(80px);
+  background: var(--green);
+  color: #0f1a13;
+  font-weight: 700;
+  font-size: 0.88rem;
+  padding: 0.6rem 1.4rem;
+  border-radius: 99px;
+  pointer-events: none;
+  opacity: 0;
+  transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+  z-index: 999;
+  white-space: nowrap;
+}
+
+.toast.show {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+
+footer {
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+
+footer a { color: var(--accent); text-decoration: none; }
+footer a:hover { text-decoration: underline; }
