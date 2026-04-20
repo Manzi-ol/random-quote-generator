@@ -1,25 +1,49 @@
 # Random Quote Generator
 
-**#07 of Manzi's 100 GitHub Projects Roadmap**
+> Get inspired — fetch random quotes by category and **share them instantly on Twitter/X**.
 
-A stylish quote generator featuring 32 curated quotes across Tech, Life, Africa, Code, and Mindset categories — with animations, auto-cycling, and sharing.
-
-## Features
-
-- **32 handpicked quotes** across 5 categories: Tech, Life, Africa, Code, Mindset
-- Category filter buttons to browse quotes by theme
-- Smooth fade animation between quotes
-- Auto-cycles to a new quote every **15 seconds**
-- **Spacebar** shortcut for instant next quote
-- Copy button — copies the full quote + author to clipboard
-- Share on X (Twitter) button — opens a pre-filled tweet
-- Quote counter shows current position (e.g. "3 / 12")
-- Toast notification on successful copy
-
-## Usage
-
-Open `index.html` in your browser — no build step needed.
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 
 ---
 
-Part of [Manzi's 100 GitHub Projects Roadmap](https://github.com/manzi)
+## Features
+
+- **200+ curated quotes** across 8 categories
+- Category filter — Motivation, Success, Wisdom, Life, Creativity, Leadership, Humor, Science
+- Smooth fade transition between quotes
+- One-click **Share on Twitter/X** button
+- Copy to clipboard button
+- Favourite quotes — save locally with localStorage
+- New quote on every page load
+- Keyboard shortcut — press `Space` for next quote
+- Responsive card design
+
+---
+
+## Run
+
+```bash
+git clone https://github.com/Manzi-ol/random-quote-generator
+# Open index.html in your browser
+```
+
+No install needed.
+
+---
+
+## Categories
+
+- Motivation · Success · Wisdom · Life
+- Creativity · Leadership · Humor · Science
+
+---
+
+## Tech Stack
+
+- **Vanilla JavaScript** — Quote logic, filtering, localStorage
+- **HTML5 / CSS3** — Card layout and transitions
+
+---
+
+*Part of [Manzi's 100 GitHub Projects Roadmap](https://github.com/Manzi-ol) · Project #07*
